@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: white;
+    color: black;
+}
+
+.dark-theme {
+    background-color: #222;
+    color: #fff;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+button {
+    margin-top: 10px;
+}
